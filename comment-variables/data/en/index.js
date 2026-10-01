@@ -353,7 +353,7 @@ export const enData = /** @type {const} */ ({
       errors: {
         messages: {
           errorNotStandardized:
-            "The error encountered is not standardized." /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#ERRORS#MESSAGES#ERRORNOTSTANDARDIZED / core: $COMMENT#EN#SHAREDVARIABLES#PUBLIC#ERRORS#MESSAGES#ERRORNOTSTANDARDIZED */,
+            "The $COMMENT#EN#SHAREDVARIABLES#WORDS#ERROR encountered is not standardized." /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#ERRORS#MESSAGES#ERRORNOTSTANDARDIZED / core: $COMMENT#EN#SHAREDVARIABLES#PUBLIC#ERRORS#MESSAGES#ERRORNOTSTANDARDIZED */,
         },
         statuses: {
           errorNotStandardized:
