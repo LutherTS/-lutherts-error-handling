@@ -66,7 +66,7 @@ const sharedVariables = undefined; // can be omitted
 
 import { templateFunctions } from "./comment-variables/template-functions/index.js"; // can be omitted
 
-/* runtimeVariables */ // wip
+/* runtimeVariables */
 
 import { runtimeVariables } from "./comment-variables/runtime-variables/index.js"; // can be omitted
 
@@ -82,7 +82,7 @@ const config = {
   libraries,
   sharedVariables,
   templateFunctions,
-  runtimeVariables, // wip
+  runtimeVariables,
 };
 
 export default config;

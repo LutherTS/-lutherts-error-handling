@@ -25,7 +25,6 @@ export const runtimeVariables = /** @type {const} */ ([
     "EN#SHAREDVARIABLES#WORDS#WARNING",
     ["WARNING", "source/comment-variables/items.js"],
   ],
-
   // defaults
   [
     "EN#SHAREDVARIABLES#PUBLIC#DEFAULTS#NUMBEROFERRORS",
