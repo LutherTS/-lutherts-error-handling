@@ -11,7 +11,7 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").TrimStringWithLimit} TrimStringWithLimit
+ * @typedef {import("../../../types/index.ts").TrimStringWithLimitType} TrimStringWithLimit
  */
 
 /* trimStringWithLimitSuite */

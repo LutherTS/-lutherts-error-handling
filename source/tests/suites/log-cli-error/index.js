@@ -7,7 +7,7 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").LogCLIError} LogCLIError
+ * @typedef {import("../../../types/index.ts").LogCLIErrorType} LogCLIError
  */
 
 /* logCLIErrorSuite */

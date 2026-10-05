@@ -7,7 +7,7 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").HighlightFirstLineOfCode} HighlightFirstLineOfCode
+ * @typedef {import("../../../types/index.ts").HighlightFirstLineOfCodeType} HighlightFirstLineOfCode
  */
 
 /* highlightFirstLineOfCodeSuite */

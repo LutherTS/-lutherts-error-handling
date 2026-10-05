@@ -1,7 +1,7 @@
 import { ERROR, WARNING } from "../../comment-variables/items.js";
 export type SourceCode = import("../../types/index.ts").SourceCode;
 export type SourceLocation = import("../../types/index.ts").SourceLocation;
-export type MakeErrorTypeError = import("../../types/index.ts").MakeErrorTypeError;
+export type MakeErrorTypeError = import("../../types/index.ts").MakeErrorTypeErrorType;
 /**
  * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKESUCCESSFALSETYPEERROR
  *

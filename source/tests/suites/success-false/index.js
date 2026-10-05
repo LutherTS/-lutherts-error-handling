@@ -10,7 +10,7 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").SuccessFalse} SuccessFalse
+ * @typedef {import("../../../types/index.ts").SuccessFalseType} SuccessFalse
  */
 
 /* successFalseSuite */

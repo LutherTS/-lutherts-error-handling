@@ -18,7 +18,7 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").MakeSuccessFalseTypeWarning} MakeSuccessFalseTypeWarning
+ * @typedef {import("../../../types/index.ts").MakeSuccessFalseTypeWarningType} MakeSuccessFalseTypeWarning
  */
 
 /* makeSuccessFalseTypeWarningSuite */

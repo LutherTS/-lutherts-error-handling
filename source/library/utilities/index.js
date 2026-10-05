@@ -20,7 +20,7 @@ import { successFalse, typeError, typeWarning } from "../constants/index.js";
 /**
  * @typedef {import("../../types/index.ts").SourceCode} SourceCode
  * @typedef {import("../../types/index.ts").SourceLocation} SourceLocation
- * @typedef {import("../../types/index.ts").MakeErrorTypeError} MakeErrorTypeError
+ * @typedef {import("../../types/index.ts").MakeErrorTypeErrorType} MakeErrorTypeError
  */
 
 /* makeSuccessFalseTypeError */

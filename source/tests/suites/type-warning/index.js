@@ -11,7 +11,7 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").TypeWarning} TypeWarning
+ * @typedef {import("../../../types/index.ts").TypeWarningType} TypeWarning
  */
 
 /* typeWarningSuite */

@@ -7,7 +7,7 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").SpaceOutESLintMessage} SpaceOutESLintMessage
+ * @typedef {import("../../../types/index.ts").SpaceOutESLintMessageType} SpaceOutESLintMessage
  */
 
 /* spaceOutESLintMessageSuite */

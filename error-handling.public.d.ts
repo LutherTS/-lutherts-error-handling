@@ -259,7 +259,7 @@ export declare const logCLIError: <T extends string, U extends string, V extends
     readonly status: U;
 }) => void;
 
-declare type MakeErrorTypeError = MakeErrorTypeError_2;
+declare type MakeErrorTypeError = MakeErrorTypeErrorType;
 
 /**
  * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEERRORTYPEERROR
@@ -276,7 +276,7 @@ export declare const makeErrorTypeError: <T extends string, U extends string>(me
     readonly status: U;
 };
 
-declare type MakeErrorTypeError_2 = typeof makeErrorTypeError;
+declare type MakeErrorTypeErrorType = typeof makeErrorTypeError;
 
 /**
  * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEERRORTYPEWARNING

@@ -7,7 +7,7 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").ShowVSCodeError} ShowVSCodeError
+ * @typedef {import("../../../types/index.ts").ShowVSCodeErrorType} ShowVSCodeError
  */
 
 /* showVSCodeErrorSuite */

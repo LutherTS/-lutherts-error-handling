@@ -11,8 +11,8 @@ import {
 } from "../../../comment-variables/items.js";
 
 /**
- * @typedef {import("../../../types/index.ts").PathExistsAsAFile} PathExistsAsAFile
- * @typedef {import("../../../types/index.ts").PathExistsAsADirectory} PathExistsAsADirectory
+ * @typedef {import("../../../types/index.ts").PathExistsAsAFileType} PathExistsAsAFile
+ * @typedef {import("../../../types/index.ts").PathExistsAsADirectoryType} PathExistsAsADirectory
  */
 
 /* pathExists */
