@@ -2,6 +2,8 @@ import { ERROR, WARNING } from "../../comment-variables/items.js";
 export type SourceCode = import("../../types/index.ts").SourceCode;
 export type SourceLocation = import("../../types/index.ts").SourceLocation;
 export type MakeErrorTypeError = import("../../types/index.ts").MakeErrorTypeErrorType;
+export type ErrorTypeErrorType<T extends string, U extends string> = import("../../types/index.ts").ErrorTypeErrorType<T, U>;
+export type ErrorTypeWarningType<T extends string, U extends string> = import("../../types/index.ts").ErrorTypeWarningType<T, U>;
 /**
  * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKESUCCESSFALSETYPEERROR
  *
@@ -73,11 +75,7 @@ export declare const makeErrorTypeWarning: <T extends string, U extends string>(
  *
  * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#SHOWVSCODEERROR
  */
-export declare const showVSCodeError: <T extends string, U extends string, V extends typeof ERROR | typeof WARNING>(vscode: unknown, error: {
-    readonly type: V;
-    readonly message: T;
-    readonly status: U;
-}) => void;
+export declare const showVSCodeError: <T extends string, U extends string, V extends typeof ERROR | typeof WARNING>(vscode: unknown, error: V extends typeof ERROR ? ErrorTypeErrorType<T, U> : ErrorTypeWarningType<T, U>) => void;
 /**
  * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#TREATVSCODEERRORS
  *
@@ -97,11 +95,7 @@ export declare const treatVSCodeErrors: (vscode: unknown, errors: ReturnType<Mak
  *
  * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#LOGCLIERROR
  */
-export declare const logCLIError: <T extends string, U extends string, V extends typeof ERROR | typeof WARNING>(error: {
-    readonly type: V;
-    readonly message: T;
-    readonly status: U;
-}) => void;
+export declare const logCLIError: <T extends string, U extends string, V extends typeof ERROR | typeof WARNING>(error: V extends typeof ERROR ? ErrorTypeErrorType<T, U> : ErrorTypeWarningType<T, U>) => void;
 /**
  * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ESCAPEREGEX
  *
