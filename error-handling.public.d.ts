@@ -216,13 +216,15 @@ export declare const ERROR_NOT_STANDARDIZED_MESSAGE: "The error encountered is n
  */
 export declare const ERROR_NOT_STANDARDIZED_STATUS: "ERROR_NOT_STANDARDIZED";
 
-declare type ErrorTypeErrorType<T extends string, U extends string> = ErrorTypeErrorType_2<T, U>;
+/** @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#ERRORTYPEERRORTYPE */
+export declare type ErrorTypeErrorType<T extends string, U extends string> = ReturnType<typeof makeErrorTypeError<T, U>>;
 
-declare type ErrorTypeErrorType_2<T extends string, U extends string> = ReturnType<typeof makeErrorTypeError<T, U>>;
+declare type ErrorTypeErrorType_2<T extends string, U extends string> = ErrorTypeErrorType<T, U>;
 
-declare type ErrorTypeWarningType<T extends string, U extends string> = ErrorTypeWarningType_2<T, U>;
+/** @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#ERRORTYPEWARNINGTYPE */
+export declare type ErrorTypeWarningType<T extends string, U extends string> = ReturnType<typeof makeErrorTypeWarning<T, U>>;
 
-declare type ErrorTypeWarningType_2<T extends string, U extends string> = ReturnType<typeof makeErrorTypeWarning<T, U>>;
+declare type ErrorTypeWarningType_2<T extends string, U extends string> = ErrorTypeWarningType<T, U>;
 
 /**
  * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ESCAPEREGEX
@@ -261,7 +263,7 @@ export declare const highlightFirstLineOfCode: (sourceCode: SourceCode) => {
  *
  * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#LOGCLIERROR
  */
-export declare const logCLIError: <T extends string, U extends string, V extends typeof ERROR | typeof WARNING>(error: V extends typeof ERROR ? ErrorTypeErrorType<T, U> : ErrorTypeWarningType<T, U>) => void;
+export declare const logCLIError: <T extends string, U extends string, V extends typeof ERROR | typeof WARNING>(error: V extends typeof ERROR ? ErrorTypeErrorType_2<T, U> : ErrorTypeWarningType_2<T, U>) => void;
 
 declare type MakeErrorTypeError = MakeErrorTypeErrorType;
 
@@ -362,7 +364,7 @@ export declare const pathExistsAsAFile: (absolutePath: string) => boolean;
  *
  * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#SHOWVSCODEERROR
  */
-export declare const showVSCodeError: <T extends string, U extends string, V extends typeof ERROR | typeof WARNING>(vscode: unknown, error: V extends typeof ERROR ? ErrorTypeErrorType<T, U> : ErrorTypeWarningType<T, U>) => void;
+export declare const showVSCodeError: <T extends string, U extends string, V extends typeof ERROR | typeof WARNING>(vscode: unknown, error: V extends typeof ERROR ? ErrorTypeErrorType_2<T, U> : ErrorTypeWarningType_2<T, U>) => void;
 
 declare type SourceCode = SourceCode_2;
 

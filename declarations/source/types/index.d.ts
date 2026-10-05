@@ -15,7 +15,9 @@ export type MakeSuccessFalseTypeErrorType = typeof makeSuccessFalseTypeError;
 export type MakeSuccessFalseTypeWarningType = typeof makeSuccessFalseTypeWarning;
 export type MakeErrorTypeErrorType = typeof makeErrorTypeError;
 export type MakeErrorTypeWarningType = typeof makeErrorTypeWarning;
+/** @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#ERRORTYPEERRORTYPE */
 export type ErrorTypeErrorType<T extends string, U extends string> = ReturnType<typeof makeErrorTypeError<T, U>>;
+/** @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#ERRORTYPEWARNINGTYPE */
 export type ErrorTypeWarningType<T extends string, U extends string> = ReturnType<typeof makeErrorTypeWarning<T, U>>;
 export type ShowVSCodeErrorType = typeof showVSCodeError;
 export type TreatVSCodeErrorsType = typeof treatVSCodeErrors;

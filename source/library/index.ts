@@ -48,3 +48,10 @@ export { atHandTemplateFunction } from "../../comment-variables/template-functio
 
 export { commentVariablesData } from "../comment-variables/public.js";
 // export { resolvedPublicData as commentVariablesData } from "../../comments.config.public.mjs";
+
+// And now exports types too.
+
+export type {
+  ErrorTypeErrorType,
+  ErrorTypeWarningType,
+} from "../types/index.ts";

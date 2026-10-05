@@ -56,10 +56,12 @@ export type MakeErrorTypeErrorType = typeof makeErrorTypeError;
 
 export type MakeErrorTypeWarningType = typeof makeErrorTypeWarning;
 
+/** @public */
 export type ErrorTypeErrorType<T extends string, U extends string> = ReturnType<
   typeof makeErrorTypeError<T, U>
 >;
 
+/** @public */
 export type ErrorTypeWarningType<
   T extends string,
   U extends string,
