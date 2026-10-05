@@ -56,6 +56,15 @@ export type MakeErrorTypeErrorType = typeof makeErrorTypeError;
 
 export type MakeErrorTypeWarningType = typeof makeErrorTypeWarning;
 
+export type ErrorTypeErrorType<T extends string, U extends string> = ReturnType<
+  typeof makeErrorTypeError<T, U>
+>;
+
+export type ErrorTypeWarningType<
+  T extends string,
+  U extends string,
+> = ReturnType<typeof makeErrorTypeWarning<T, U>>;
+
 export type ShowVSCodeErrorType = typeof showVSCodeError;
 
 export type TreatVSCodeErrorsType = typeof treatVSCodeErrors;

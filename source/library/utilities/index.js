@@ -23,6 +23,18 @@ import { successFalse, typeError, typeWarning } from "../constants/index.js";
  * @typedef {import("../../types/index.ts").MakeErrorTypeErrorType} MakeErrorTypeError
  */
 
+/**
+ * @template {string} T
+ * @template {string} U
+ * @typedef {import("../../types/index.ts").ErrorTypeErrorType<T, U>} ErrorTypeErrorType
+ */
+
+/**
+ * @template {string} T
+ * @template {string} U
+ * @typedef {import("../../types/index.ts").ErrorTypeWarningType<T, U>} ErrorTypeWarningType
+ */
+
 /* makeSuccessFalseTypeError */
 
 /**
@@ -132,8 +144,8 @@ export const showVSCodeError =
   /** @template {string} T, @template {string} U, @template {typeof ERROR | typeof WARNING} V */ (
     // /** @type {VSCode} */ vscode,
     /** @type {unknown} */ vscode,
-    // /** @type {ReturnType<MakeErrorTypeError<T, U>> | ReturnType<MakeErrorTypeWarning<T, U>>} */ error,
-    /** @type {{ readonly type: V; readonly message: T; readonly status: U;}} */ error,
+    /** @type {V extends typeof ERROR ? ErrorTypeErrorType<T, U> : ErrorTypeWarningType<T, U>} */ error,
+    // /** @type {{ readonly type: V; readonly message: T; readonly status: U;}} */ error,
   ) => {
     switch (error.type) {
       case ERROR:
@@ -186,7 +198,7 @@ export const treatVSCodeErrors = (
  */
 export const logCLIError =
   /** @template {string} T, @template {string} U, @template {typeof ERROR | typeof WARNING} V */ (
-    /** @type {{ readonly type: V; readonly message: T; readonly status: U;}} */ error,
+    /** @type {V extends typeof ERROR ? ErrorTypeErrorType<T, U> : ErrorTypeWarningType<T, U>} */ error,
   ) => {
     switch (error.type) {
       case ERROR:
