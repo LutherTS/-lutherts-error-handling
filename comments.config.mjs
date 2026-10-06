@@ -195,6 +195,18 @@ export const resolvedConfigData = /** @type {const} */ ({
                 }
               }
             }
+          },
+          "types": {
+            "public": {
+              "errorTypeError": {
+                "key": "EN#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEERROR",
+                "value": "The universal shape of an error of `{type: error}` satisfying this error-handling library."
+              },
+              "errorTypeWarning": {
+                "key": "EN#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEWARNING",
+                "value": "The universal shape of an error of `{type: warning}` satisfying this error-handling library."
+              }
+            }
           }
         }
       }
@@ -290,6 +302,16 @@ export const resolvedConfigData = /** @type {const} */ ({
         "directory": {
           "key": "EN#TEMPLATEFUNCTIONS#RETURNPATHEXISTSASA#DIRECTORY",
           "value": "`true` if the path is a directory, `false` otherwise."
+        }
+      },
+      "errorType": {
+        "error": {
+          "key": "EN#TEMPLATEFUNCTIONS#ERRORTYPE#ERROR",
+          "value": "The universal shape of an error of `{type: error}` satisfying this error-handling library."
+        },
+        "warning": {
+          "key": "EN#TEMPLATEFUNCTIONS#ERRORTYPE#WARNING",
+          "value": "The universal shape of an error of `{type: warning}` satisfying this error-handling library."
         }
       }
     },
@@ -943,6 +965,18 @@ export const resolvedConfigData = /** @type {const} */ ({
                 }
               }
             }
+          },
+          "types": {
+            "public": {
+              "errorTypeError": {
+                "key": "FR#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEERROR",
+                "value": "La forme universelle d'une erreur de `{type: error}` compatible avec cette librairie de gestion d'erreurs."
+              },
+              "errorTypeWarning": {
+                "key": "FR#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEWARNING",
+                "value": "La forme universelle d'une erreur de `{type: warning}` compatible avec cette librairie de gestion d'erreurs."
+              }
+            }
           }
         }
       }
@@ -1024,6 +1058,16 @@ export const resolvedConfigData = /** @type {const} */ ({
         "directory": {
           "key": "FR#TEMPLATEFUNCTIONS#RETURNPATHEXISTSASA#DIRECTORY",
           "value": "`true` si le chemin est un dossier, `false` le cas échéant."
+        }
+      },
+      "errorType": {
+        "error": {
+          "key": "FR#TEMPLATEFUNCTIONS#ERRORTYPE#ERROR",
+          "value": "La forme universelle d'une erreur de `{type: error}` compatible avec cette librairie de gestion d'erreurs."
+        },
+        "warning": {
+          "key": "FR#TEMPLATEFUNCTIONS#ERRORTYPE#WARNING",
+          "value": "La forme universelle d'une erreur de `{type: warning}` compatible avec cette librairie de gestion d'erreurs."
         }
       }
     },

@@ -195,6 +195,18 @@ export declare const resolvedConfigData: {
                             };
                         };
                     };
+                    readonly types: {
+                        readonly public: {
+                            readonly errorTypeError: {
+                                readonly key: "EN#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEERROR";
+                                readonly value: "The universal shape of an error of `{type: error}` satisfying this error-handling library.";
+                            };
+                            readonly errorTypeWarning: {
+                                readonly key: "EN#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEWARNING";
+                                readonly value: "The universal shape of an error of `{type: warning}` satisfying this error-handling library.";
+                            };
+                        };
+                    };
                 };
             };
         };
@@ -289,6 +301,16 @@ export declare const resolvedConfigData: {
                 readonly directory: {
                     readonly key: "EN#TEMPLATEFUNCTIONS#RETURNPATHEXISTSASA#DIRECTORY";
                     readonly value: "`true` if the path is a directory, `false` otherwise.";
+                };
+            };
+            readonly errorType: {
+                readonly error: {
+                    readonly key: "EN#TEMPLATEFUNCTIONS#ERRORTYPE#ERROR";
+                    readonly value: "The universal shape of an error of `{type: error}` satisfying this error-handling library.";
+                };
+                readonly warning: {
+                    readonly key: "EN#TEMPLATEFUNCTIONS#ERRORTYPE#WARNING";
+                    readonly value: "The universal shape of an error of `{type: warning}` satisfying this error-handling library.";
                 };
             };
         };
@@ -943,6 +965,18 @@ export declare const resolvedConfigData: {
                             };
                         };
                     };
+                    readonly types: {
+                        readonly public: {
+                            readonly errorTypeError: {
+                                readonly key: "FR#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEERROR";
+                                readonly value: "La forme universelle d'une erreur de `{type: error}` compatible avec cette librairie de gestion d'erreurs.";
+                            };
+                            readonly errorTypeWarning: {
+                                readonly key: "FR#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEWARNING";
+                                readonly value: "La forme universelle d'une erreur de `{type: warning}` compatible avec cette librairie de gestion d'erreurs.";
+                            };
+                        };
+                    };
                 };
             };
         };
@@ -1023,6 +1057,16 @@ export declare const resolvedConfigData: {
                 readonly directory: {
                     readonly key: "FR#TEMPLATEFUNCTIONS#RETURNPATHEXISTSASA#DIRECTORY";
                     readonly value: "`true` si le chemin est un dossier, `false` le cas échéant.";
+                };
+            };
+            readonly errorType: {
+                readonly error: {
+                    readonly key: "FR#TEMPLATEFUNCTIONS#ERRORTYPE#ERROR";
+                    readonly value: "La forme universelle d'une erreur de `{type: error}` compatible avec cette librairie de gestion d'erreurs.";
+                };
+                readonly warning: {
+                    readonly key: "FR#TEMPLATEFUNCTIONS#ERRORTYPE#WARNING";
+                    readonly value: "La forme universelle d'une erreur de `{type: warning}` compatible avec cette librairie de gestion d'erreurs.";
                 };
             };
         };

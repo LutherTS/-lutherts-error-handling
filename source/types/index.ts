@@ -56,12 +56,18 @@ export type MakeErrorTypeErrorType = typeof makeErrorTypeError;
 
 export type MakeErrorTypeWarningType = typeof makeErrorTypeWarning;
 
-/** @public */
+/**
+ * $COMMENT#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEERROR
+ * @public
+ */
 export type ErrorTypeErrorType<T extends string, U extends string> = ReturnType<
   typeof makeErrorTypeError<T, U>
 >;
 
-/** @public */
+/**
+ * $COMMENT#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEWARNING
+ * @public
+ */
 export type ErrorTypeWarningType<
   T extends string,
   U extends string,

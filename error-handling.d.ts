@@ -77,6 +77,8 @@ export declare const commentVariablesData: {
             readonly "_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#LOGCLIERROR": "Void.";
             readonly "_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASAFILE": "`true` if the path is a file, `false` otherwise.";
             readonly "_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY": "`true` if the path is a directory, `false` otherwise.";
+            readonly "_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEERROR": "The universal shape of an error of `{type: error}` satisfying this error-handling library.";
+            readonly "_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEWARNING": "The universal shape of an error of `{type: warning}` satisfying this error-handling library.";
             readonly "_LUTHERTS_ERROR_HANDLING#SHAREDVARIABLES#PUBLIC#ERRORS#TYPES#ERROR": "error";
             readonly "_LUTHERTS_ERROR_HANDLING#SHAREDVARIABLES#PUBLIC#ERRORS#TYPES#WARNING": "warning";
             readonly "_LUTHERTS_ERROR_HANDLING#SHAREDVARIABLES#PUBLIC#IDENTIFIERS#ARGUMENTS#MESSAGE": "message";
@@ -151,6 +153,8 @@ export declare const commentVariablesData: {
             readonly "_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#LOGCLIERROR": "Void. (Aucun retour.)";
             readonly "_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASAFILE": "`true` si le chemin est un fichier, `false` le cas échéant.";
             readonly "_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY": "`true` si le chemin est un dossier, `false` le cas échéant.";
+            readonly "_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEERROR": "La forme universelle d'une erreur de `{type: error}` compatible avec cette librairie de gestion d'erreurs.";
+            readonly "_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEWARNING": "La forme universelle d'une erreur de `{type: warning}` compatible avec cette librairie de gestion d'erreurs.";
             readonly "_LUTHERTS_ERROR_HANDLING#SHAREDVARIABLES#PUBLIC#ERRORS#MESSAGES#ERRORNOTSTANDARDIZED": "The error encountered is not standardized.";
             readonly "_LUTHERTS_ERROR_HANDLING#SHAREDVARIABLES#PUBLIC#ERRORS#STATUSES#ERRORNOTSTANDARDIZED": "ERROR_NOT_STANDARDIZED";
             readonly "_LUTHERTS_ERROR_HANDLING#SHAREDVARIABLES#PUBLIC#ERRORS#TYPES#ERROR": "error";
@@ -220,12 +224,18 @@ export declare const ERROR_NOT_STANDARDIZED_MESSAGE: "The error encountered is n
  */
 export declare const ERROR_NOT_STANDARDIZED_STATUS: "ERROR_NOT_STANDARDIZED";
 
-/** @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#ERRORTYPEERRORTYPE */
+/**
+ * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEERROR
+ * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#ERRORTYPEERRORTYPE
+ */
 export declare type ErrorTypeErrorType<T extends string, U extends string> = ReturnType<typeof makeErrorTypeError<T, U>>;
 
 declare type ErrorTypeErrorType_2<T extends string, U extends string> = ErrorTypeErrorType<T, U>;
 
-/** @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#ERRORTYPEWARNINGTYPE */
+/**
+ * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#TYPES#PUBLIC#ERRORTYPEWARNING
+ * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#ERRORTYPEWARNINGTYPE
+ */
 export declare type ErrorTypeWarningType<T extends string, U extends string> = ReturnType<typeof makeErrorTypeWarning<T, U>>;
 
 declare type ErrorTypeWarningType_2<T extends string, U extends string> = ErrorTypeWarningType<T, U>;

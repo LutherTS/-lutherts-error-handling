@@ -88,4 +88,16 @@ export const enTemplateFunctions = {
     },
     afterComposed: (/** @type {string} */ string) => string,
   },
+  // #ERRORTYPE#
+  errorType: {
+    beforeComposed: (/** @type {string} */ string) => {
+      const parts = string.split("§");
+      const part1 = parts[1];
+
+      return /** @type {const} */ (
+        `The universal shape of an $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#ERROR of \`{${part1}}\` satisfying this error-handling library.`
+      );
+    },
+    afterComposed: (/** @type {string} */ string) => string,
+  },
 };
