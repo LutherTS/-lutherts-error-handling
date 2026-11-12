@@ -1,6 +1,6 @@
 {
   "name": "@lutherts/error-handling",
-  "version": "0.2.19",
+  "version": "0.2.20",
   "description": "My personal library for how I handle errors across my projects under my own standards.",
   "keywords": [
     "errors",
