@@ -54,6 +54,16 @@ export const enData = /** @type {const} */ ({
                 "EN#TEMPLATEFUNCTIONS#DEFPATHEXISTSASA#FILE" /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASAFILE / core: $COMMENT#EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASAFILE */,
               pathExistsAsADirectory:
                 "EN#TEMPLATEFUNCTIONS#DEFPATHEXISTSASA#DIRECTORY" /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY / core: $COMMENT#EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY */,
+              adaptESLintLineToVSCode:
+                "Adapts an ESLint line number to a VS Code line number, meaning from 1-based to 1-based. (No changes, but this utility centralizes the behavior just in case.)" /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE / core: $COMMENT#EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE */,
+              adaptESLintColumnToVSCode:
+                "Adapts an ESLint column number to a VS Code column number, meaning from 0-based to 1-based." /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE / core: $COMMENT#EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE */,
+              adaptVSCodeLineColumnToZeroBased:
+                "Adapts a VS Code line or column number from 1-based to 0-based in order to be passed as an argument to `new vscode.Position`." /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED / core: $COMMENT#EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED */,
+              getVSCodePositionsFromESLintLoc:
+                "Turns an ESLint `SourceLocation` instance into its respective start and end positions in VS Code." /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC / core: $COMMENT#EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC */,
+              makeVSCodeRangeFromESLintLOC:
+                "Turns an ESLint `SourceLocation` instance into a `vscode.Range` instance." /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC / core: $COMMENT#EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC */,
             },
           },
         },
@@ -80,6 +90,13 @@ export const enData = /** @type {const} */ ({
                 "EN#TEMPLATEFUNCTIONS#ATHAND#SOURCECODE" /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCECODE / core: $COMMENT#EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCECODE */,
               absolutePath:
                 "EN#TEMPLATEFUNCTIONS#ATHAND#ABSOLUTEPATH" /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#ABSOLUTEPATH / core: $COMMENT#EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#ABSOLUTEPATH */,
+              line: "An ESLint line number." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINE / core: $COMMENT#EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINE */,
+              column:
+                "An ESLint column number." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#COLUMN / core: $COMMENT#EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#COLUMN */,
+              lineColumn:
+                "A VS Code line or column number." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINECOLUMN / core: $COMMENT#EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINECOLUMN */,
+              sourceLocation:
+                "EN#TEMPLATEFUNCTIONS#ATHAND#SOURCELOCATION" /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION / core: $COMMENT#EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION */,
             },
           },
         },
@@ -112,6 +129,16 @@ export const enData = /** @type {const} */ ({
                 "EN#TEMPLATEFUNCTIONS#RETURNPATHEXISTSASA#FILE" /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASAFILE / core: $COMMENT#EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASAFILE */,
               pathExistsAsADirectory:
                 "EN#TEMPLATEFUNCTIONS#RETURNPATHEXISTSASA#DIRECTORY" /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY / core: $COMMENT#EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY */,
+              adaptESLintLineToVSCode:
+                "The adapted VS Code line number." /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE / core: $COMMENT#EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE */,
+              adaptESLintColumnToVSCode:
+                "The adapted VS Code column number." /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE / core: $COMMENT#EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE */,
+              adaptVSCodeLineColumnToZeroBased:
+                "The adapted VS Code line or column number." /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED / core: $COMMENT#EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED */,
+              getVSCodePositionsFromESLintLoc:
+                "An object with the obtained start and end `vscode.Position` instances as properties." /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC / core: $COMMENT#EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC */,
+              makeVSCodeRangeFromESLintLOC:
+                "The `vscode.Range` instance." /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC / core: $COMMENT#EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC */,
             },
           },
         },
@@ -135,6 +162,8 @@ export const enData = /** @type {const} */ ({
         "sourceCode§The file's `SourceCode` object" /* variations: $COMMENT#TEMPLATEFUNCTIONS#ATHAND#SOURCECODE / core: $COMMENT#EN#TEMPLATEFUNCTIONS#ATHAND#SOURCECODE */,
       absolutePath:
         "absolutePath§The absolute path" /* variations: $COMMENT#TEMPLATEFUNCTIONS#ATHAND#ABSOLUTEPATH / core: $COMMENT#EN#TEMPLATEFUNCTIONS#ATHAND#ABSOLUTEPATH */,
+      sourceLocation:
+        "sourceLocation§The `SourceLocation` instance" /* variations: $COMMENT#TEMPLATEFUNCTIONS#ATHAND#SOURCELOCATION / core: $COMMENT#EN#TEMPLATEFUNCTIONS#ATHAND#SOURCELOCATION */,
     },
     applyLast: {
       successFalse:
@@ -459,7 +488,6 @@ export const enData = /** @type {const} */ ({
     },
   }, // To explain what's going on here, these variables are both public, and composed variables exclusives thanks to them being explicit composed variables exclusives. Meanwhile, composedVariablesExclusives can still refer to them as aliases in order to keep its organization. And now, not only are the variables in runtimeVariables runtime variables, they are runtime variables whose values can also be used inside comments (and beyond!) as shared variables within consuming libraries.
   // So say a library wants to say "uses the same limitation of $COMMENT#EN#SHAREDVARIABLES#PUBLIC#DEFAULTS#NUMBEROFERRORS as the utility [utility's shared variable as name] from the library [library's shared variable as name]", as these values are used as runtime values in the imported library. If the limitation changes to 4, by simply updating the library not only does that limitation updates as a runtime value, it also updates as a comment in the documentation, syncing the code and the documentation of both libraries at the same time.
-  // (I need to do this live for my talk of September 23.)
 });
 
 /* manual composedVariablesExclusives */

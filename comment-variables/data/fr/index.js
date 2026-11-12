@@ -54,6 +54,16 @@ export const frData = /** @type {const} */ ({
                 "FR#TEMPLATEFUNCTIONS#DEFPATHEXISTSASA#FILE" /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASAFILE / core: $COMMENT#FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASAFILE */,
               pathExistsAsADirectory:
                 "FR#TEMPLATEFUNCTIONS#DEFPATHEXISTSASA#DIRECTORY" /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY / core: $COMMENT#FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY */,
+              adaptESLintLineToVSCode:
+                "Adapte un numéro de ligne ESLint en un numéro de ligne VS Code, de base 1 à base 1. (Aucun changement certes, mais l'utilitaire centralise ce comportement au cas où.)" /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE / core: $COMMENT#FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE */,
+              adaptESLintColumnToVSCode:
+                "Adapte un numéro de colonne ESLint en un numéro de colonne VS Code, de base 0 à base 1." /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE / core: $COMMENT#FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE */,
+              adaptVSCodeLineColumnToZeroBased:
+                "Adapte un numéro de ligne ou de colonne VS Code de base 0 à base 1 pour pouvoir servir d'argument à `new vscode.Position`." /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED / core: $COMMENT#FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED */,
+              getVSCodePositionsFromESLintLoc:
+                "Transforme une instance ESLint `SourceLocation` en ses positions de début et de fin respectives sur VS Code." /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC / core: $COMMENT#FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC */,
+              makeVSCodeRangeFromESLintLOC:
+                "Transforme une instance ESLint `SourceLocation` en une instance `vscode.Range`." /* variations: $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC / core: $COMMENT#FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC */,
             },
           },
         },
@@ -80,6 +90,13 @@ export const frData = /** @type {const} */ ({
                 "L'objet `SourceCode` du fichier $COMMENT#FR#COMPOSEDVARIABLESEXCLUSIVES#CONCERNÉ." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCECODE / core: $COMMENT#FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCECODE */,
               absolutePath:
                 "Le chemin absolu $COMMENT#FR#COMPOSEDVARIABLESEXCLUSIVES#CONCERNÉ." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#ABSOLUTEPATH / core: $COMMENT#FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#ABSOLUTEPATH */,
+              line: "Un numéro de ligne ESLint." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINE / core: $COMMENT#FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINE */,
+              column:
+                "Un numéro de colonne ESLint." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#COLUMN / core: $COMMENT#FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#COLUMN */,
+              lineColumn:
+                "Un numéro de ligne ou de colonne VS Code." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINECOLUMN / core: $COMMENT#FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINECOLUMN */,
+              sourceLocation:
+                "L'instance `SourceLocation` $COMMENT#FR#COMPOSEDVARIABLESEXCLUSIVES#CONCERNÉE." /* variations: $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION / core: $COMMENT#FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION */,
             },
           },
         },
@@ -112,6 +129,16 @@ export const frData = /** @type {const} */ ({
                 "FR#TEMPLATEFUNCTIONS#RETURNPATHEXISTSASA#FILE" /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASAFILE / core: $COMMENT#FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASAFILE */,
               pathExistsAsADirectory:
                 "FR#TEMPLATEFUNCTIONS#RETURNPATHEXISTSASA#DIRECTORY" /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY / core: $COMMENT#FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY */,
+              adaptESLintLineToVSCode:
+                "Le numéro de ligne VS Code adapté." /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE / core: $COMMENT#FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE */,
+              adaptESLintColumnToVSCode:
+                "Le numéro de colonne VS Code adapté." /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE / core: $COMMENT#FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE */,
+              adaptVSCodeLineColumnToZeroBased:
+                "Le numéro de ligne ou de colonne VS Code adapté." /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED / core: $COMMENT#FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED */,
+              getVSCodePositionsFromESLintLoc:
+                "Un objet avec les instances `vscode.Position` de début et de fin obtenues pour propriétés." /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC / core: $COMMENT#FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC */,
+              makeVSCodeRangeFromESLintLOC:
+                "L'instance `vscode.Range`." /* variations: $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC / core: $COMMENT#FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC */,
             },
           },
         },

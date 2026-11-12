@@ -34,6 +34,10 @@ export {
   highlightFirstLineOfCode,
   pathExistsAsAFile,
   pathExistsAsADirectory,
+  adaptESLintLineToVSCode,
+  adaptESLintColumnToVSCode,
+  getVSCodePositionsFromESLintLoc,
+  makeVSCodeRangeFromESLintLOC,
 } from "./utilities/index.js";
 
 /* secondary exports */

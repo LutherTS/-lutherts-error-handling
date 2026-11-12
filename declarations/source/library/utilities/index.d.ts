@@ -2,6 +2,8 @@ import { ERROR, WARNING } from "../../comment-variables/items.js";
 export type SourceCode = import("../../types/index.ts").SourceCode;
 export type SourceLocation = import("../../types/index.ts").SourceLocation;
 export type MakeErrorTypeError = import("../../types/index.ts").MakeErrorTypeErrorType;
+export type Range = import("../../types/index.ts").Range;
+export type Position = import("../../types/index.ts").Position;
 export type ErrorTypeErrorType<T extends string, U extends string> = import("../../types/index.ts").ErrorTypeErrorType<T, U>;
 export type ErrorTypeWarningType<T extends string, U extends string> = import("../../types/index.ts").ErrorTypeWarningType<T, U>;
 /**
@@ -160,3 +162,44 @@ export declare const pathExistsAsAFile: (absolutePath: string) => boolean;
  * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#PATHEXISTSASADIRECTORY
  */
 export declare const pathExistsAsADirectory: (absolutePath: string) => boolean;
+/**
+ * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE
+ *
+ * @param line - $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINE
+ * @returns $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE
+ *
+ * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#ADAPTESLINTLINETOVSCODE
+ */
+export declare const adaptESLintLineToVSCode: (line: number) => number;
+/**
+ * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE
+ *
+ * @param column - $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#COLUMN
+ * @returns $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE
+ *
+ * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE
+ */
+export declare const adaptESLintColumnToVSCode: (column: number) => number;
+/**
+ * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC
+ *
+ * @param loc - $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION
+ * @param vscode - $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#VSCODE
+ * @returns $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC
+ *
+ * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC
+ */
+export declare const getVSCodePositionsFromESLintLoc: (loc: SourceLocation, vscode: unknown) => {
+    startPosition: import("vscode").Position;
+    endPosition: import("vscode").Position;
+};
+/**
+ * $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC
+ *
+ * @param loc - $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION
+ * @param vscode - $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#VSCODE
+ * @returns $COMMENT#_LUTHERTS_ERROR_HANDLING#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC
+ *
+ * @public $COMMENT#_LUTHERTS_ERROR_HANDLING#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC
+ */
+export declare const makeVSCodeRangeFromESLintLOC: (loc: SourceLocation, vscode: unknown) => import("vscode").Range;

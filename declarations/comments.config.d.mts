@@ -88,6 +88,26 @@ export declare const resolvedConfigData: {
                                     readonly key: "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY";
                                     readonly value: "Tells if a path actually exists as a directory.";
                                 };
+                                readonly adaptESLintLineToVSCode: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE";
+                                    readonly value: "Adapts an ESLint line number to a VS Code line number, meaning from 1-based to 1-based. (No changes, but this utility centralizes the behavior just in case.)";
+                                };
+                                readonly adaptESLintColumnToVSCode: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE";
+                                    readonly value: "Adapts an ESLint column number to a VS Code column number, meaning from 0-based to 1-based.";
+                                };
+                                readonly adaptVSCodeLineColumnToZeroBased: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED";
+                                    readonly value: "Adapts a VS Code line or column number from 1-based to 0-based in order to be passed as an argument to `new vscode.Position`.";
+                                };
+                                readonly getVSCodePositionsFromESLintLoc: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC";
+                                    readonly value: "Turns an ESLint `SourceLocation` instance into its respective start and end positions in VS Code.";
+                                };
+                                readonly makeVSCodeRangeFromESLintLOC: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC";
+                                    readonly value: "Turns an ESLint `SourceLocation` instance into a `vscode.Range` instance.";
+                                };
                             };
                         };
                     };
@@ -133,6 +153,22 @@ export declare const resolvedConfigData: {
                                 readonly absolutePath: {
                                     readonly key: "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#ABSOLUTEPATH";
                                     readonly value: "The absolute path at hand.";
+                                };
+                                readonly line: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINE";
+                                    readonly value: "An ESLint line number.";
+                                };
+                                readonly column: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#COLUMN";
+                                    readonly value: "An ESLint column number.";
+                                };
+                                readonly lineColumn: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINECOLUMN";
+                                    readonly value: "A VS Code line or column number.";
+                                };
+                                readonly sourceLocation: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION";
+                                    readonly value: "The `SourceLocation` instance at hand.";
                                 };
                             };
                         };
@@ -192,6 +228,26 @@ export declare const resolvedConfigData: {
                                     readonly key: "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY";
                                     readonly value: "`true` if the path is a directory, `false` otherwise.";
                                 };
+                                readonly adaptESLintLineToVSCode: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE";
+                                    readonly value: "The adapted VS Code line number.";
+                                };
+                                readonly adaptESLintColumnToVSCode: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE";
+                                    readonly value: "The adapted VS Code column number.";
+                                };
+                                readonly adaptVSCodeLineColumnToZeroBased: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED";
+                                    readonly value: "The adapted VS Code line or column number.";
+                                };
+                                readonly getVSCodePositionsFromESLintLoc: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC";
+                                    readonly value: "An object with the obtained start and end `vscode.Position` instances as properties.";
+                                };
+                                readonly makeVSCodeRangeFromESLintLOC: {
+                                    readonly key: "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC";
+                                    readonly value: "The `vscode.Range` instance.";
+                                };
                             };
                         };
                     };
@@ -223,6 +279,10 @@ export declare const resolvedConfigData: {
                 readonly absolutePath: {
                     readonly key: "EN#TEMPLATEFUNCTIONS#ATHAND#ABSOLUTEPATH";
                     readonly value: "The absolute path at hand.";
+                };
+                readonly sourceLocation: {
+                    readonly key: "EN#TEMPLATEFUNCTIONS#ATHAND#SOURCELOCATION";
+                    readonly value: "The `SourceLocation` instance at hand.";
                 };
             };
             readonly applyLast: {
@@ -858,6 +918,26 @@ export declare const resolvedConfigData: {
                                     readonly key: "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY";
                                     readonly value: "Informe de l'existence d'un chemin en tant que dossier.";
                                 };
+                                readonly adaptESLintLineToVSCode: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE";
+                                    readonly value: "Adapte un numéro de ligne ESLint en un numéro de ligne VS Code, de base 1 à base 1. (Aucun changement certes, mais l'utilitaire centralise ce comportement au cas où.)";
+                                };
+                                readonly adaptESLintColumnToVSCode: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE";
+                                    readonly value: "Adapte un numéro de colonne ESLint en un numéro de colonne VS Code, de base 0 à base 1.";
+                                };
+                                readonly adaptVSCodeLineColumnToZeroBased: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED";
+                                    readonly value: "Adapte un numéro de ligne ou de colonne VS Code de base 0 à base 1 pour pouvoir servir d'argument à `new vscode.Position`.";
+                                };
+                                readonly getVSCodePositionsFromESLintLoc: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC";
+                                    readonly value: "Transforme une instance ESLint `SourceLocation` en ses positions de début et de fin respectives sur VS Code.";
+                                };
+                                readonly makeVSCodeRangeFromESLintLOC: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC";
+                                    readonly value: "Transforme une instance ESLint `SourceLocation` en une instance `vscode.Range`.";
+                                };
                             };
                         };
                     };
@@ -903,6 +983,22 @@ export declare const resolvedConfigData: {
                                 readonly absolutePath: {
                                     readonly key: "FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#ABSOLUTEPATH";
                                     readonly value: "Le chemin absolu concerné.";
+                                };
+                                readonly line: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINE";
+                                    readonly value: "Un numéro de ligne ESLint.";
+                                };
+                                readonly column: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#COLUMN";
+                                    readonly value: "Un numéro de colonne ESLint.";
+                                };
+                                readonly lineColumn: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINECOLUMN";
+                                    readonly value: "Un numéro de ligne ou de colonne VS Code.";
+                                };
+                                readonly sourceLocation: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION";
+                                    readonly value: "L'instance `SourceLocation` concernée.";
                                 };
                             };
                         };
@@ -961,6 +1057,26 @@ export declare const resolvedConfigData: {
                                 readonly pathExistsAsADirectory: {
                                     readonly key: "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY";
                                     readonly value: "`true` si le chemin est un dossier, `false` le cas échéant.";
+                                };
+                                readonly adaptESLintLineToVSCode: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE";
+                                    readonly value: "Le numéro de ligne VS Code adapté.";
+                                };
+                                readonly adaptESLintColumnToVSCode: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE";
+                                    readonly value: "Le numéro de colonne VS Code adapté.";
+                                };
+                                readonly adaptVSCodeLineColumnToZeroBased: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED";
+                                    readonly value: "Le numéro de ligne ou de colonne VS Code adapté.";
+                                };
+                                readonly getVSCodePositionsFromESLintLoc: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC";
+                                    readonly value: "Un objet avec les instances `vscode.Position` de début et de fin obtenues pour propriétés.";
+                                };
+                                readonly makeVSCodeRangeFromESLintLOC: {
+                                    readonly key: "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC";
+                                    readonly value: "L'instance `vscode.Range`.";
                                 };
                             };
                         };

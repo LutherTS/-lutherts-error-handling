@@ -5,6 +5,7 @@ import type { successFalse, successTrue, typeError, typeWarning, makeSuccessFals
 export type VSCode = typeof vscode;
 export type { SourceCode } from "eslint";
 export type SourceLocation = TSESTree.SourceLocation;
+export type { Range, Position } from "vscode";
 export type SuccessFalseType = typeof successFalse;
 export type SuccessTrueType = typeof successTrue;
 export type TypeErrorType = typeof typeError;

@@ -88,6 +88,26 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "pathExistsAsADirectory": {
                   "key": "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY",
                   "value": "Tells if a path actually exists as a directory."
+                },
+                "adaptESLintLineToVSCode": {
+                  "key": "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE",
+                  "value": "Adapts an ESLint line number to a VS Code line number, meaning from 1-based to 1-based. (No changes, but this utility centralizes the behavior just in case.)"
+                },
+                "adaptESLintColumnToVSCode": {
+                  "key": "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE",
+                  "value": "Adapts an ESLint column number to a VS Code column number, meaning from 0-based to 1-based."
+                },
+                "adaptVSCodeLineColumnToZeroBased": {
+                  "key": "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED",
+                  "value": "Adapts a VS Code line or column number from 1-based to 0-based in order to be passed as an argument to `new vscode.Position`."
+                },
+                "getVSCodePositionsFromESLintLoc": {
+                  "key": "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC",
+                  "value": "Turns an ESLint `SourceLocation` instance into its respective start and end positions in VS Code."
+                },
+                "makeVSCodeRangeFromESLintLOC": {
+                  "key": "EN#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC",
+                  "value": "Turns an ESLint `SourceLocation` instance into a `vscode.Range` instance."
                 }
               }
             }
@@ -134,6 +154,22 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "absolutePath": {
                   "key": "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#ABSOLUTEPATH",
                   "value": "The absolute path at hand."
+                },
+                "line": {
+                  "key": "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINE",
+                  "value": "An ESLint line number."
+                },
+                "column": {
+                  "key": "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#COLUMN",
+                  "value": "An ESLint column number."
+                },
+                "lineColumn": {
+                  "key": "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINECOLUMN",
+                  "value": "A VS Code line or column number."
+                },
+                "sourceLocation": {
+                  "key": "EN#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION",
+                  "value": "The `SourceLocation` instance at hand."
                 }
               }
             }
@@ -192,6 +228,26 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "pathExistsAsADirectory": {
                   "key": "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY",
                   "value": "`true` if the path is a directory, `false` otherwise."
+                },
+                "adaptESLintLineToVSCode": {
+                  "key": "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE",
+                  "value": "The adapted VS Code line number."
+                },
+                "adaptESLintColumnToVSCode": {
+                  "key": "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE",
+                  "value": "The adapted VS Code column number."
+                },
+                "adaptVSCodeLineColumnToZeroBased": {
+                  "key": "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED",
+                  "value": "The adapted VS Code line or column number."
+                },
+                "getVSCodePositionsFromESLintLoc": {
+                  "key": "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC",
+                  "value": "An object with the obtained start and end `vscode.Position` instances as properties."
+                },
+                "makeVSCodeRangeFromESLintLOC": {
+                  "key": "EN#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC",
+                  "value": "The `vscode.Range` instance."
                 }
               }
             }
@@ -224,6 +280,10 @@ export const resolvedConfigData = /** @type {const} */ ({
         "absolutePath": {
           "key": "EN#TEMPLATEFUNCTIONS#ATHAND#ABSOLUTEPATH",
           "value": "The absolute path at hand."
+        },
+        "sourceLocation": {
+          "key": "EN#TEMPLATEFUNCTIONS#ATHAND#SOURCELOCATION",
+          "value": "The `SourceLocation` instance at hand."
         }
       },
       "applyLast": {
@@ -858,6 +918,26 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "pathExistsAsADirectory": {
                   "key": "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY",
                   "value": "Informe de l'existence d'un chemin en tant que dossier."
+                },
+                "adaptESLintLineToVSCode": {
+                  "key": "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE",
+                  "value": "Adapte un numéro de ligne ESLint en un numéro de ligne VS Code, de base 1 à base 1. (Aucun changement certes, mais l'utilitaire centralise ce comportement au cas où.)"
+                },
+                "adaptESLintColumnToVSCode": {
+                  "key": "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE",
+                  "value": "Adapte un numéro de colonne ESLint en un numéro de colonne VS Code, de base 0 à base 1."
+                },
+                "adaptVSCodeLineColumnToZeroBased": {
+                  "key": "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED",
+                  "value": "Adapte un numéro de ligne ou de colonne VS Code de base 0 à base 1 pour pouvoir servir d'argument à `new vscode.Position`."
+                },
+                "getVSCodePositionsFromESLintLoc": {
+                  "key": "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC",
+                  "value": "Transforme une instance ESLint `SourceLocation` en ses positions de début et de fin respectives sur VS Code."
+                },
+                "makeVSCodeRangeFromESLintLOC": {
+                  "key": "FR#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC",
+                  "value": "Transforme une instance ESLint `SourceLocation` en une instance `vscode.Range`."
                 }
               }
             }
@@ -904,6 +984,22 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "absolutePath": {
                   "key": "FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#ABSOLUTEPATH",
                   "value": "Le chemin absolu concerné."
+                },
+                "line": {
+                  "key": "FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINE",
+                  "value": "Un numéro de ligne ESLint."
+                },
+                "column": {
+                  "key": "FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#COLUMN",
+                  "value": "Un numéro de colonne ESLint."
+                },
+                "lineColumn": {
+                  "key": "FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINECOLUMN",
+                  "value": "Un numéro de ligne ou de colonne VS Code."
+                },
+                "sourceLocation": {
+                  "key": "FR#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION",
+                  "value": "L'instance `SourceLocation` concernée."
                 }
               }
             }
@@ -962,6 +1058,26 @@ export const resolvedConfigData = /** @type {const} */ ({
                 "pathExistsAsADirectory": {
                   "key": "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#PATHEXISTSASADIRECTORY",
                   "value": "`true` si le chemin est un dossier, `false` le cas échéant."
+                },
+                "adaptESLintLineToVSCode": {
+                  "key": "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE",
+                  "value": "Le numéro de ligne VS Code adapté."
+                },
+                "adaptESLintColumnToVSCode": {
+                  "key": "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE",
+                  "value": "Le numéro de colonne VS Code adapté."
+                },
+                "adaptVSCodeLineColumnToZeroBased": {
+                  "key": "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED",
+                  "value": "Le numéro de ligne ou de colonne VS Code adapté."
+                },
+                "getVSCodePositionsFromESLintLoc": {
+                  "key": "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC",
+                  "value": "Un objet avec les instances `vscode.Position` de début et de fin obtenues pour propriétés."
+                },
+                "makeVSCodeRangeFromESLintLOC": {
+                  "key": "FR#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC",
+                  "value": "L'instance `vscode.Range`."
                 }
               }
             }

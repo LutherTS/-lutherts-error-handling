@@ -35,6 +35,8 @@ export type { SourceCode } from "eslint";
 
 export type SourceLocation = TSESTree.SourceLocation;
 
+export type { Range, Position } from "vscode";
+
 export type SuccessFalseType = typeof successFalse;
 
 export type SuccessTrueType = typeof successTrue;

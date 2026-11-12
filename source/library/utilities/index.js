@@ -21,6 +21,8 @@ import { successFalse, typeError, typeWarning } from "../constants/index.js";
  * @typedef {import("../../types/index.ts").SourceCode} SourceCode
  * @typedef {import("../../types/index.ts").SourceLocation} SourceLocation
  * @typedef {import("../../types/index.ts").MakeErrorTypeErrorType} MakeErrorTypeError
+ * @typedef {import("../../types/index.ts").Range} Range
+ * @typedef {import("../../types/index.ts").Position} Position
  */
 
 /**
@@ -332,4 +334,113 @@ export const pathExistsAsADirectory = (/** @type {string} */ absolutePath) => {
   if (!isDirectory) return false;
 
   return true;
+};
+
+/* adaptESLintLineToVSCode */
+
+/**
+ * $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE
+ *
+ * @param line - $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINE
+ * @returns $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTLINETOVSCODE
+ *
+ * @public
+ */
+export const adaptESLintLineToVSCode = (/** @type {number} */ line) => line;
+
+/* adaptESLintColumnToVSCode */
+
+/**
+ * $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE
+ *
+ * @param column - $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#COLUMN
+ * @returns $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTESLINTCOLUMNTOVSCODE
+ *
+ * @public
+ */
+export const adaptESLintColumnToVSCode = (/** @type {number} */ column) =>
+  column + 1;
+
+/* getVSCodePositionsFromESLintLoc */
+
+/**
+ * $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED
+ *
+ * @param lineColumn - $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#LINECOLUMN
+ * @returns $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#ADAPTVSCODELINECOLUMNTOZEROBASED
+ *
+ * @public
+ */
+const adaptVSCodeLineColumnToZeroBased = (/** @type {number} */ lineColumn) =>
+  lineColumn - 1;
+
+/**
+ * $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC
+ *
+ * @param loc - $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION
+ * @param vscode - $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#VSCODE
+ * @returns $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#GETVSCODEPOSITIONSFROMESLINTLOC
+ *
+ * @public
+ */
+export const getVSCodePositionsFromESLintLoc = (
+  /** @type {SourceLocation} */ loc,
+  /** @type {unknown} */ vscode,
+) => {
+  const {
+    start: { line: eslintStartLine, column: eslintStartColumn },
+    end: { line: eslintEndLine, column: eslintEndColumn },
+  } = loc;
+
+  const vscodeStartLine = adaptVSCodeLineColumnToZeroBased(
+    adaptESLintLineToVSCode(eslintStartLine),
+  );
+  const vscodeStartColumn = adaptVSCodeLineColumnToZeroBased(
+    adaptESLintColumnToVSCode(eslintStartColumn),
+  );
+  const vscodeEndLine = adaptVSCodeLineColumnToZeroBased(
+    adaptESLintLineToVSCode(eslintEndLine),
+  );
+  const vscodeEndColumn = adaptVSCodeLineColumnToZeroBased(
+    adaptESLintColumnToVSCode(eslintEndColumn),
+  );
+
+  const startPosition = /** @type {Position} */ (
+    new vscode.Position(vscodeStartLine, vscodeStartColumn)
+  );
+  const endPosition = /** @type {Position} */ (
+    new vscode.Position(vscodeEndLine, vscodeEndColumn)
+  );
+
+  return {
+    startPosition,
+    endPosition,
+  };
+};
+
+/* makeVSCodeRangeFromESLintLOC */
+
+/**
+ * $COMMENT#TSDOC#SRC#LIB#DEFS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC
+ *
+ * @param loc - $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#SOURCELOCATION
+ * @param vscode - $COMMENT#TSDOC#SRC#LIB#PARAMS#UTILS#PUBLIC#VSCODE
+ * @returns $COMMENT#TSDOC#SRC#LIB#RETURNS#UTILS#PUBLIC#MAKEVSCODERANGEFROMESLINTLOC
+ *
+ * @public
+ */
+export const makeVSCodeRangeFromESLintLOC = (
+  /** @type {SourceLocation} */ loc,
+  /** @type {unknown} */ vscode,
+) => {
+  const { startPosition, endPosition } = getVSCodePositionsFromESLintLoc(
+    loc,
+    vscode,
+  );
+
+  const vscodeRange = /** @type {Range} */ (
+    new vscode.Range(startPosition, endPosition)
+  );
+
+  return vscodeRange;
 };
